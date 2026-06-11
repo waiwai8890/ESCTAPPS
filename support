@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ESCT Support</title>
+</head>
+<body>
+    <h1>ESCT Support</h1>
+
+    <h2>Reaper Marker Mate Cyber</h2>
+
+    <p>If you need assistance, bug reporting, or feature requests, please contact:</p>
+
+    <p>Email: support@esct.hk</p>
+
+    <p>App Version: 2.0</p>
+
+    <p>Supported Devices:</p>
+    <ul>
+        <li>iPhone</li>
+        <li>iPad</li>
+    </ul>
+
+    <p>Features:</p>
+    <ul>
+        <li>Audio Import</li>
+        <li>Marker Creation</li>
+        <li>Timecode Editing</li>
+        <li>REAPER CSV Export</li>
+    </ul>
+</body>
+</html>
